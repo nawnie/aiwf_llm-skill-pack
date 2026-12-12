@@ -123,6 +123,8 @@ Every skill Shawn authored for this pack is grouped in browser lists with an all
 | Growth | `aiwf-youtube-adsense` | Covers channels, APIs, YPP, AdSense, rights, policy, and monetization. | Planning or auditing YouTube and publisher revenue work. |
 <!-- AIWF-SKILL-CATALOG:END -->
 
+For inference-serving plans, use the [Throughput Lab](https://aiembeddedsystems.com/tools/throughput/) to explore prompt-processing and generation assumptions before benchmarking on your own hardware.
+
 ## Security Authority
 
 The security family permits passive review and non-destructive local or repository checks. Exact authorization is required before remote scans, account tests, exploit payloads, firewall or identity changes, quarantine, credential rotation, isolation, destructive remediation, or notifications. Security output records evidence, confidence, approvals, validation, and residual risk; it does not claim certification or guaranteed safety.
